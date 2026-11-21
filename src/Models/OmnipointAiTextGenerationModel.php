@@ -13,6 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+use Nilambar\OmnipointAi\Http\OpenCodeSession;
 use Nilambar\OmnipointAi\Provider\OmnipointAiProvider;
 use WordPress\AiClient\Providers\Http\DTO\Request;
 use WordPress\AiClient\Providers\Http\Enums\HttpMethodEnum;
@@ -42,10 +43,12 @@ class OmnipointAiTextGenerationModel extends AbstractOpenAiCompatibleTextGenerat
 		array $headers = [],
 		$data = null
 	): Request {
+		$url = OmnipointAiProvider::url( $path );
+
 		return new Request(
 			$method,
-			OmnipointAiProvider::url( $path ),
-			$headers,
+			$url,
+			OpenCodeSession::add_header( $headers, $url, $data ),
 			$data,
 			$this->getRequestOptions()
 		);

@@ -13,6 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+use Nilambar\OmnipointAi\Http\OpenCodeSession;
 use Nilambar\OmnipointAi\Provider\OmnipointAiProvider;
 use Nilambar\OmnipointAi\Settings;
 use WordPress\AiClient\Messages\Enums\ModalityEnum;
@@ -79,10 +80,12 @@ class OmnipointAiModelMetadataDirectory extends AbstractOpenAiCompatibleModelMet
 	 * @return Request The request object.
 	 */
 	protected function createRequest( HttpMethodEnum $method, string $path, array $headers = [], $data = null ): Request {
+		$url = OmnipointAiProvider::url( $path );
+
 		return new Request(
 			$method,
-			OmnipointAiProvider::url( $path ),
-			$headers,
+			$url,
+			OpenCodeSession::add_header( $headers, $url, $data ),
 			$data
 		);
 	}
