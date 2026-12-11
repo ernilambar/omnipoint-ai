@@ -26,9 +26,7 @@ OMNIPOINT_AI_API_KEY=your-api-key
 
 ## Contributing
 
-1. Install dev dependencies: `composer install`
-2. Run linting before submitting a PR: `composer lint` (use `composer format` to auto-fix)
-3. Open a pull request with a clear description of the change.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, coding standards, and pull request guidelines.
 
 ## License
 
