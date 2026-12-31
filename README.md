@@ -5,6 +5,7 @@ WordPress plugin that registers any OpenAI-compatible API endpoint as an AI prov
 [![Latest release](https://img.shields.io/github/v/release/ernilambar/omnipoint-ai?label=release&color=blue)](https://github.com/ernilambar/omnipoint-ai/releases/latest)
 [![CI status](https://img.shields.io/github/actions/workflow/status/ernilambar/omnipoint-ai/php-lint.yml?branch=main&label=CI)](https://github.com/ernilambar/omnipoint-ai/actions/workflows/php-lint.yml)
 [![Minimum WordPress version](https://img.shields.io/badge/WordPress-7.0%2B-blue?logo=wordpress)](#requirements)
+[![Required PHP version](https://img.shields.io/badge/PHP-7.4%2B-blue?logo=php)](#requirements)
 [![License](https://img.shields.io/github/license/ernilambar/omnipoint-ai?label=license&color=blue)](LICENSE)
 
 ## Requirements
