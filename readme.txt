@@ -53,18 +53,18 @@ Yes, unless the endpoint you configure does not require one. Set it under Settin
 == Changelog ==
 
 = 1.0.4 - 2026-09-27 =
-* Added: display the API error message on the settings screen
-* Changed: use the selected default model for automatic model selection
-* Fixed: keep the previous endpoint URL when an invalid URL is entered
+* Added: Display the API error message on the settings screen
+* Changed: Use the selected default model for automatic model selection
+* Fixed: Keep the previous endpoint URL when an invalid URL is entered
 
 = 1.0.3 - 2026-08-16 =
-* Added: fix slug issue
+* Added: Fix slug issue
 
 = 1.0.2 - 2026-08-06 =
-* Added: cleanup options in uninstall
+* Added: Cleanup options in uninstall
 
 = 1.0.1 - 2026-08-06 =
-* Added: updater implementation from GitHub
+* Added: Updater implementation from GitHub
 
 = 1.0.0 - 2026-07-30 =
 * Initial release

@@ -3,6 +3,8 @@ minimumReleaseAge: 10080  # 7 days in minutes
 minimumReleaseAgeExclude:
   - "@wordpress/prettier-config"
   - wp-prettier
+  # First-party package, released 2026-12-31; remove once older than 7 days.
+  - "@nilambar/flatlog"
   # Patched versions for GHSA-g3hv-75wg-m249 / GHSA-3g3m-2fjr-6pw4.
   # Released 2026-10-27; remove once older than 7 days.
   - glob@14.0.2

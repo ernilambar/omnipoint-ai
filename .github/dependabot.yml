@@ -4,3 +4,12 @@ updates:
     directory: '/'
     schedule:
       interval: 'monthly'
+    groups:
+      # First match wins: minor and patch batch into one PR; majors fall through to the catch-all group.
+      minor-and-patch:
+        update-types:
+          - 'minor'
+          - 'patch'
+      major:
+        update-types:
+          - 'major'
